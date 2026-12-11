@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>~*~ The Official Gabi Levi Tribute Page ~*~ Best Viewed in Wet Clay</title>
+<style>
+  :root{
+    --pink:#ff2fb3; --cyan:#00e5ff; --lime:#b6ff00; --yellow:#fff200; --purple:#6a00ff;
+    --clay:#b0663a; --clay-dark:#8a4a26; --sauce:#d6231a;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; color:#fff; font-family:"Comic Sans MS","Comic Neue","Chalkboard SE",cursive,sans-serif;
+    background:#0b0030;
+    background-image:
+      radial-gradient(2px 2px at 20px 30px,#fff,transparent),
+      radial-gradient(2px 2px at 80px 120px,#ffe9ff,transparent),
+      radial-gradient(1.5px 1.5px at 150px 60px,#bff,transparent),
+      radial-gradient(2px 2px at 200px 180px,#fff,transparent),
+      radial-gradient(1px 1px at 40px 200px,#ff9,transparent);
+    background-size:220px 220px;
+    cursor:crosshair;
+    overflow-x:hidden;
+  }
+  a{color:var(--cyan)}
+  a:visited{color:var(--pink)}
+  .wrap{max-width:960px;margin:0 auto;padding:10px}
+
+  /* marquee */
+  .marquee{background:#000;border-top:3px ridge var(--yellow);border-bottom:3px ridge var(--yellow);overflow:hidden;white-space:nowrap;padding:6px 0;font-weight:bold;color:var(--lime);font-size:18px}
+  .marquee span{display:inline-block;padding-left:100%;animation:scroll 28s linear infinite}
+  @keyframes scroll{to{transform:translateX(-100%)}}
+
+  .blink{animation:blink 1s steps(2,start) infinite}
+  @keyframes blink{to{visibility:hidden}}
+
+  /* wordart */
+  .wordart{
+    font-family:Impact,"Arial Black",sans-serif;font-size:clamp(46px,11vw,110px);line-height:1;margin:10px 0 0;text-align:center;
+    background:linear-gradient(180deg,#fff200 0%,#ff2fb3 45%,#6a00ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+    -webkit-text-stroke:2px #000;filter:drop-shadow(5px 5px 0 #000) drop-shadow(0 0 14px var(--pink));
+    transform:perspective(500px) rotateX(14deg);letter-spacing:2px;
+  }
+  .rainbow{background:linear-gradient(90deg,red,orange,yellow,lime,cyan,blue,violet,red);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rb 3s linear infinite;font-weight:bold}
+  @keyframes rb{to{background-position:200% 0}}
+  .center{text-align:center}
+  .sub{font-size:20px;margin:6px 0 14px}
+
+  /* boxes */
+  .box{background:rgba(20,0,60,.88);border:6px ridge var(--pink);padding:16px;margin:22px 0;position:relative}
+  .box.alt{border-color:var(--cyan)}
+  .box.alt2{border-color:var(--lime)}
+  .box.alt3{border-color:var(--yellow)}
+  h2{font-family:Impact,"Arial Black",sans-serif;font-size:clamp(26px,5vw,40px);margin:0 0 10px;text-align:center;text-transform:uppercase;letter-spacing:1px;color:var(--yellow);text-shadow:3px 3px 0 var(--pink),6px 6px 0 #000}
+  h3{color:var(--lime);margin:4px 0}
+  hr.rb{border:0;height:8px;background:linear-gradient(90deg,red,orange,yellow,lime,cyan,blue,violet,red);margin:14px 0}
+
+  /* buttons */
+  button,.btn{
+    font-family:inherit;font-weight:bold;font-size:16px;padding:8px 16px;cursor:pointer;color:#000;
+    background:linear-gradient(#fff,#ccc);border:4px outset #eee;
+  }
+  button:active{border-style:inset}
+  button.hot{background:linear-gradient(var(--yellow),#ffa800)}
+  button.pink{background:linear-gradient(#ff9ee0,var(--pink));color:#fff;text-shadow:1px 1px 0 #000}
+  input,select,textarea{font-family:inherit;font-size:16px;padding:6px;border:3px inset #999;background:#fff;color:#000;max-width:100%}
+
+  /* hero row */
+  .hero-row{display:flex;gap:16px;align-items:center;justify-content:center;flex-wrap:wrap}
+  .gabi-face{
+    width:170px;height:170px;border-radius:50%;border:6px ridge var(--yellow);
+    background:radial-gradient(circle at 35% 30%,#ffe0c2,#e5a46f 70%);display:flex;align-items:center;justify-content:center;
+    font-size:92px;animation:spin3d 6s linear infinite;box-shadow:0 0 25px var(--pink);
+  }
+  @keyframes spin3d{0%{transform:rotateY(0)}100%{transform:rotateY(360deg)}}
+  .counter{display:inline-block;background:#000;border:3px inset #888;padding:4px 8px;font-family:"Courier New",monospace;color:var(--lime);letter-spacing:4px;font-size:22px}
+  .construction{background:repeating-linear-gradient(45deg,#ffe600,#ffe600 14px,#000 14px,#000 28px);color:#000;font-weight:bold;text-align:center;padding:6px;border:3px solid #000;margin:10px 0}
+  .construction span{background:#ffe600;padding:2px 10px}
+
+  /* grid cards */
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+  .card{background:rgba(255,255,255,.07);border:3px dashed var(--cyan);padding:12px}
+  .card .big{font-size:42px}
+  .quote{font-size:19px}
+  .quote small{display:block;color:#bbb;font-size:13px;margin-top:4px}
+
+  /* hit parade */
+  .parade li{margin:10px 0;padding:10px;background:rgba(255,255,255,.07);border-left:10px solid var(--pink);list-style:none;font-size:18px}
+  .parade{padding:0;margin:0}
+  .parade .rank{font-family:Impact,sans-serif;font-size:30px;color:var(--yellow);margin-right:10px}
+  .parade em{display:block;color:#ccc;font-size:14px;margin-top:4px}
+
+  /* clay */
+  .clay-stage{display:flex;flex-direction:column;align-items:center;gap:10px}
+  #clay{
+    width:230px;height:200px;background:radial-gradient(circle at 35% 30%,#d28a5c,var(--clay) 55%,var(--clay-dark));
+    border-radius:50% 50% 45% 55% / 55% 45% 55% 45%;transition:border-radius .4s,transform .15s,filter .5s,background .5s;cursor:grab;
+    box-shadow:inset -12px -14px 30px rgba(0,0,0,.35),0 8px 0 #4b2610;user-select:none;
+  }
+  #clay.set{filter:grayscale(1) contrast(1.2);border-radius:6px;background:#777;box-shadow:inset 0 0 0 4px #444,0 8px 0 #222}
+  .readout{min-height:50px;text-align:center;font-size:18px;color:var(--yellow)}
+
+  /* umami */
+  .meter{height:30px;background:#222;border:3px inset #888;position:relative;margin:8px 0}
+  .meter>i{display:block;height:100%;width:0;background:repeating-linear-gradient(45deg,var(--pink),var(--pink) 10px,var(--yellow) 10px,var(--yellow) 20px);transition:width 1s}
+
+  /* modes */
+  body.nogravity .float{animation:floaty var(--d,7s) ease-in-out infinite alternate;animation-delay:var(--dl,0s)}
+  @keyframes floaty{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(var(--x,18px),var(--y,-34px)) rotate(var(--r,3deg))}100%{transform:translate(calc(var(--x,18px) * -1),calc(var(--y,-34px) * -.6)) rotate(calc(var(--r,3deg) * -1))}}
+  body.sauce{animation:saucespin 1.6s ease-in-out infinite alternate}
+  @keyframes saucespin{0%{filter:hue-rotate(0) saturate(1.4)}100%{filter:hue-rotate(-35deg) saturate(2.4) blur(.6px)}}
+  #saucebar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:50;background:#7a0b05;color:#fff;border-top:5px ridge #ff6a5a;padding:10px;text-align:center}
+  body.sauce #saucebar{display:block}
+  body.sauce .drip{display:block}
+  .drip{display:none;position:fixed;top:0;left:0;right:0;height:60px;z-index:40;pointer-events:none;
+    background:radial-gradient(circle at 10px 0,var(--sauce) 20px,transparent 21px) 0 0/50px 60px repeat-x;animation:drip 3s ease-in infinite alternate}
+  @keyframes drip{to{height:130px}}
+  .sauce-prog{height:14px;background:#000;border:2px inset #999;margin:6px auto;max-width:420px}
+  .sauce-prog i{display:block;height:100%;width:3%;background:var(--sauce);animation:fake 9s ease-out infinite}
+  @keyframes fake{0%{width:3%}85%{width:97%}100%{width:97%}}
+
+  /* mad libs */
+  .ml{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin-bottom:10px}
+  .ml label{font-size:14px;color:var(--lime);display:block}
+  .ml input{width:100%}
+  #mlout{background:#fffbe0;color:#222;border:4px double #333;padding:14px;font-size:18px;min-height:90px;font-family:"Georgia",serif;line-height:1.5;margin-top:8px}
+  #mlout b{color:var(--pink)}
+
+  /* dolphin lp */
+  .lp{background:linear-gradient(#e0fbff,#7fd8ff);color:#04334d;border:4px solid #fff;padding:20px;text-align:center}
+  .lp h4{font-family:Georgia,serif;font-size:30px;margin:6px 0}
+  .lp .cta{background:#04334d;color:#fff;border:0;padding:12px 24px;border-radius:30px;font-size:18px}
+  .lp .tick{font-family:"Courier New",monospace;font-size:26px;color:#c00;font-weight:bold}
+
+  /* listing */
+  .listing{background:#fff;color:#222;font-family:Helvetica,Arial,sans-serif;max-width:360px;margin:0 auto;border:3px solid var(--pink);border-radius:14px;overflow:hidden}
+  .listing .pic{height:170px;background:linear-gradient(135deg,#ffb27a,#ff5e91 50%,#7a5cff);display:flex;align-items:center;justify-content:center;font-size:76px}
+  .listing .t{padding:12px 14px}
+  .listing .t b{font-size:17px}
+  .listing p{margin:4px 0;font-size:14px}
+
+  /* certs */
+  .cert{background:#fffbe6;color:#3a2a00;border:8px double #b8860b;padding:14px;text-align:center;font-family:Georgia,serif}
+  .cert .ttl{font-size:13px;letter-spacing:3px;text-transform:uppercase}
+  .cert .aw{font-size:22px;font-weight:bold;margin:6px 0;color:#7a1f1f}
+  .cert .seal{font-size:34px}
+
+  /* timeline */
+  .tl{border-left:6px dotted var(--yellow);margin-left:12px;padding-left:18px}
+  .tl div{margin:0 0 16px;position:relative}
+  .tl div:before{content:"★";position:absolute;left:-34px;top:0;color:var(--yellow);background:#0b0030;font-size:20px}
+  .tl .d{color:var(--cyan);font-weight:bold;font-size:14px}
+
+  /* guestbook */
+  .gb-entry{background:rgba(255,255,255,.07);border:2px solid var(--lime);padding:10px;margin:10px 0}
+  .gb-entry b{color:var(--yellow)}
+  .gb-entry small{color:#aaa;float:right}
+
+  /* campaigns */
+  .camp{background:linear-gradient(135deg,rgba(255,47,179,.25),rgba(0,229,255,.25));border:4px groove var(--yellow);padding:12px;text-align:center}
+  .camp .em{font-size:44px}
+  .camp b{font-size:20px;color:var(--yellow)}
+  .camp p{margin:6px 0 0;font-size:14px;color:#eee}
+
+  footer{text-align:center;padding:20px 0 90px;font-size:14px;color:#ccc}
+  .badge{display:inline-block;border:2px outset #ddd;background:#222;color:#fff;font-size:11px;padding:3px 7px;margin:3px;font-family:Arial,sans-serif}
+
+  .spark{position:fixed;pointer-events:none;z-index:99;font-size:18px;animation:fade .9s forwards}
+  @keyframes fade{to{opacity:0;transform:translateY(24px) scale(.3) rotate(120deg)}}
+  .goose{position:fixed;top:-60px;z-index:98;font-size:40px;pointer-events:none;animation:fall 5s linear forwards}
+  @keyframes fall{to{transform:translateY(115vh) rotate(540deg)}}
+  .navbar{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:12px 0}
+  .navbar a{background:linear-gradient(#fff,#bbb);color:#000;text-decoration:none;font-weight:bold;padding:6px 12px;border:4px outset #eee;font-size:15px}
+  .navbar a:hover{background:var(--yellow)}
+  .toolbar{position:sticky;top:0;z-index:30;background:#000;padding:6px;text-align:center;border-bottom:3px ridge var(--cyan)}
+</style>
+</head>
+<body>
+
+<div class="drip"></div>
+<div id="saucebar">
+  <div>🍅 YOU ARE NOW <b>LOST IN THE SAUCE</b> 🍅</div>
+  <div class="sauce-prog"><i></i></div>
+  <button class="hot" onclick="toggleSauce()">Find myself (take or leave)</button>
+</div>
+
+<div class="marquee"><span>★ ~ WELCOME TO THE OFFICIAL GABI LEVI TRIBUTE PAGE ~ ★ &nbsp; Last day at Function: FRIDAY, DEC 11 &nbsp; ★ &nbsp; Next stop: Airbnb + Mom Mode 👶 &nbsp; ★ &nbsp; Wet clay all day ★ No gravity mode ★ Lost in the sauce ★ Umami ★ Beep boop ★ &nbsp; Don't you dare be a stranger. XO! ★</span></div>
+
+<div class="toolbar">
+  <button class="pink" id="gravBtn" onclick="toggleGravity()">🚀 NO GRAVITY MODE: OFF</button>
+  <button class="hot" onclick="toggleSauce()">🍅 LOST IN THE SAUCE</button>
+  <button onclick="beepBoop()">🤖 BEEP BOOP</button>
+  <button onclick="gooseRain()">🪿 SILLY GOOSE</button>
+</div>
+
+<div class="wrap">
+
+  <!-- HERO -->
+  <div class="float" style="--x:10px;--y:-14px;--d:6s">
+    <h1 class="wordart">GABI LEVI</h1>
+    <div class="center sub rainbow">~*~ An Ode, A Tribute, A Whole Whole Whole Lotta Wet Clay ~*~</div>
+  </div>
+
+  <div class="hero-row">
+    <div class="gabi-face float" style="--x:20px;--y:-26px;--d:5s">👩🏻‍🎨</div>
+    <div class="center">
+      <div class="counter" id="counter">0000001</div>
+      <div style="font-size:13px;color:#ccc">You are visitor #1 (it's you, Gabi)</div>
+      <div style="margin-top:10px;font-size:18px">Director, Brand Strategy<br>Chief Word Nerd · Ruthless Simplifier<br>Grand High Witch of the Trust Coven</div>
+    </div>
+    <div class="center">
+      <div style="font-size:60px;--d:4s" class="float">🪿🐬🍅</div>
+      <div class="blink" style="color:var(--yellow);font-size:20px;font-weight:bold">FUNCTION DAYS SERVED: <span id="days">535</span></div>
+    </div>
+  </div>
+
+  <div class="construction"><span>🚧 THIS PAGE IS UNDER CONSTRUCTION 🚧 (it is wet clay. take or leave.)</span></div>
+
+  <div class="navbar">
+    <a href="#note">A Note</a><a href="#top5">Top 5</a><a href="#campaigns">The Work</a><a href="#clay-sec">Wet Clay</a>
+    <a href="#umami">Umami</a><a href="#madlibs">Mad Libs</a><a href="#dolphin">Dolphin LP</a><a href="#timeline">Timeline</a>
+    <a href="#awards">Awards</a><a href="#next">What's Next</a><a href="#guestbook">Guestbook</a>
+  </div>
+
+  <!-- NOTE FROM EMMA -->
+  <div class="box" id="note">
+    <h2>★ A Note From Emma ★</h2>
+    <div style="background:#fffbe0;color:#222;padding:16px;font-family:Georgia,serif;font-size:18px;line-height:1.6;border:4px double #333">
+      Gabi!!<br><br>
+      I've never been good at goodbyes, and this one is the worst because we talk 5 out of 5 work days, roughly 7 out of every 8 hours. Not sure how I'm going to get through a day without you telling me what's wet clay and what's actually done.<br><br>
+      You came up with the Equinox campaign, the Eight Sleep campaign, the Erewhon campaign, and Sweetgreen, to name a few. You make strategy sharper, funnier, and so much more human than anyone I know, and you made every single one of those partnerships better. I'm so proud of you, and so happy for you and your little dude.<br><br>
+      This site is 100% wet clay. Take or leave. XO,<br>
+      <b>Emma</b> 💛
+    </div>
+  </div>
+
+  <!-- TOP 5 -->
+  <div class="box alt float" id="top5" style="--x:8px;--y:-18px;--d:8s">
+    <h2>🏆 Gabi-isms Hit Parade 🏆</h2>
+    <p class="center" style="margin-top:0">"Wet clay is literally one of Gabi's top 5 expressions." (Emma, May 2026, on the record.) Here's the countdown. Click a hit to hear it.</p>
+    <ol class="parade">
+      <li onclick="beepBoop()"><span class="rank">#5</span><b>"Beep boop"</b><em>Technical term for: the robotic, blah-blah part of the process. Used liberally. Aaron has formally recognized Gabi as one of "the best beep borps out there."</em></li>
+      <li onclick="toggleSauce()"><span class="rank">#4</span><b>"Lost in the sauce"</b><em>"One of the latest and greatest." (Gabi, 5/26/26.) Brent: "we might be spirit animals."</em></li>
+      <li onclick="document.getElementById('umami').scrollIntoView()"><span class="rank">#3</span><b>"Umami"</b><em>The magic that only happens when two brands/ideas combine. Cannot be faked. Cannot be reproduced without Gabi.</em></li>
+      <li onclick="toggleGravity()"><span class="rank">#2</span><b>"No gravity mode"</b><em>No holds barred, no regrets moves, nothing is too weird to say out loud. "I love no gravity mode tho." (Gabi, 4/9/26.) Tova, on her last day: "Who will suspend gravity with us?"</em></li>
+      <li onclick="document.getElementById('clay-sec').scrollIntoView()"><span class="rank">#1</span><b>"Wet clay"</b><em>An idea that's real enough to react to but nowhere near set. Brent: "literally the best metaphor." It has its own Slack emoji. It has been spotted in Marketing Leadership meetings with no Gabi present. The phrase has escaped containment.</em></li>
+    </ol>
+    <p class="center"><b>Honorable mentions:</b> "take or leave" · "XO!" · "lookinngggg" · "you just let me knowwww" · "party pooper (yuck!)" · "ruthless simplifying" · "word-nerdery" · "trust tree" · "trust coven" · "Copy paste. Ew."</p>
+  </div>
+
+  <!-- CAMPAIGNS -->
+  <div class="box alt2" id="campaigns">
+    <h2>💥 The Work (A Few Of Them) 💥</h2>
+    <p class="center" style="margin-top:0">Gabi came up with these. Gabi. Not "contributed to." Came up with.</p>
+    <div class="grid">
+      <div class="camp float" style="--d:6s"><div class="em">🏋️</div><b>EQUINOX</b><p>Conceived by Gabi. Now a permanent part of the Equinox lore.</p></div>
+      <div class="camp float" style="--d:7s;--x:-14px"><div class="em">😴</div><b>EIGHT SLEEP</b><p>"What happened last night?" Falling in a car. Knighted by a dolphin. Chasing a croissant. Her note: "What if you reversed some of them."</p></div>
+      <div class="camp float" style="--d:5s"><div class="em">🥤</div><b>EREWHON</b><p>Because of course there's an Erewhon campaign. Also Gabi's.</p></div>
+      <div class="camp float" style="--d:8s;--x:-10px"><div class="em">🥗</div><b>SWEETGREEN</b><p>Obsessed with the leafy greens emoji. Wanted a hot sauce one. Still waiting on a hot sauce one.</p></div>
+    </div>
+    <p class="center" style="margin-bottom:0"><i>...and so, so many more. Also: the Brand Foundation mad libs, the Trust Tree, the Brand Health Tracker, and one (1) successful campaign against "Go Function Yourself": "I think we can beat Go Function Yourself."</i></p>
+  </div>
+
+  <!-- CLAY -->
+  <div class="box" id="clay-sec">
+    <h2>🧱 Interactive Wet Clay 🧱</h2>
+    <div class="clay-stage">
+      <div id="clay" title="Squish me"></div>
+      <div style="width:100%;max-width:420px" class="center">
+        <label for="set">Wet clay ◀━━━━━━▶ Set in stone</label>
+        <input type="range" id="set" min="0" max="100" value="0" style="width:100%">
+      </div>
+      <div class="readout" id="clayout">Click, drag, and squish the clay. It's a strategy. It's not done.</div>
+      <div>
+        <button class="hot" onclick="reshape()">Reshape the strategy</button>
+        <button onclick="takeLeave('take')">✅ Take</button>
+        <button onclick="takeLeave('leave')">🚫 Leave</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- UMAMI -->
+  <div class="box alt3" id="umami">
+    <h2>🍄 The Umami Machine 🍄</h2>
+    <p class="center" style="margin-top:0">"It's like the umami that happens when you bring two things together." Pick two ingredients. Find out how much magic exists between them.</p>
+    <div class="center">
+      <select id="u1"></select> <b style="font-size:24px">+</b> <select id="u2"></select><br><br>
+      <button class="hot" onclick="umami()">COMBINE ✨</button>
+    </div>
+    <div class="meter"><i id="umeter"></i></div>
+    <div class="readout" id="uout">Add two ingredients to unlock an experience only these two can have.</div>
+  </div>
+
+  <!-- MAD LIBS -->
+  <div class="box alt" id="madlibs">
+    <h2>📝 Gabi Mad Libs (Brand Foundation Edition) 📝</h2>
+    <p class="center" style="margin-top:0">Fill in the blanks. Do not get too emotional with the responses. (You will.)</p>
+    <div class="ml">
+      <div><label>A noun</label><input id="m1" value="strategy deck"></div>
+      <div><label>An adjective</label><input id="m2" value="spicy"></div>
+      <div><label>A partner brand</label><input id="m3" value="Erewhon"></div>
+      <div><label>A snack</label><input id="m4" value="hot sauce"></div>
+      <div><label>A verb ending in -ing</label><input id="m5" value="simplifying"></div>
+      <div><label>A very long word, stretched</label><input id="m6" value="lookinnngggg"></div>
+    </div>
+    <div class="center"><button class="hot" onclick="mad()">Write the brief ✍️</button> <button onclick="gabiism()">🎲 Random Gabi-ism</button></div>
+    <div id="mlout">Your brief will appear here...</div>
+  </div>
+
+  <!-- DOLPHIN -->
+  <div class="box alt2" id="dolphin">
+    <h2>🐬 Dolphin Landing Page 🐬</h2>
+    <p class="center" style="margin-top:0">"...the seemingly impossible is, in fact, possible, sometimes in mere minutes (shoutout to dolphin landing pages)." Built to spec. Fully deployed in the amount of time below.</p>
+    <div class="lp">
+      <div style="font-size:60px">🐬</div>
+      <h4>Join the Pod.</h4>
+      <p>Your body is trying to tell you something. Dolphins already know.</p>
+      <div class="tick">⏱ Built in <span id="lpt">04:59</span></div>
+      <p><button class="cta" onclick="beepBoop();this.textContent='You are in the pod 🐬'">Get Started</button></p>
+      <small>*Not medical advice. Dolphins are not licensed clinicians.</small>
+    </div>
+  </div>
+
+  <!-- TIMELINE -->
+  <div class="box" id="timeline">
+    <h2>📅 The Gabi Years 📅</h2>
+    <div class="tl">
+      <div><span class="d">JUN 24, 2025</span><br>Gabi joins Function. Lightning strikes. Twice, actually. Emma starts the same week.</div>
+      <div><span class="d">JUL 29, 2025</span><br>Creates "The Official Trust Tree of Consumer Learnings," complete with scrappy OnePulse deck and strange hypotheses.</div>
+      <div><span class="d">SEP 2025</span><br>Hears the pitch for "Go Function Yourself." Responds: "I think we can beat Go Function Yourself. Idk if we embrace that..............."</div>
+      <div><span class="d">OCT 2025</span><br>#witches is born. The Trust Coven is formally established. Gabi, on the dress code: "all black long gauzy... Kate Moss as inspo."</div>
+      <div><span class="d">JAN 2026</span><br>Brand Foundation Mad Libs ship. Tova: "Love the mad libs gabby!"</div>
+      <div><span class="d">MAR 2026</span><br>Redscout, "our scrappy sauce international research partner," is introduced to the world. Safe.</div>
+      <div><span class="d">APR 9, 2026</span><br>"NO F***ING GRAVITY MODE." History is made. #noregrets</div>
+      <div><span class="d">MAY 26, 2026</span><br>Wet clay is officially certified as a top 5 expression. Brent is converted on the spot.</div>
+      <div><span class="d">JUN 25, 2026</span><br>"366 of trust trees and big dreams." Also: "not the wet clay emoji 😂"</div>
+      <div><span class="d">OCT 5, 2026</span><br>Eight Sleep creative: ice cream with the King of England, a croissant chase, and a dolphin knighting. Peak no gravity.</div>
+      <div><span class="d">DEC 8, 2026</span><br>Announces the move to Airbnb and the title of Mom. Entire company immediately cries in #marketing-full-team.</div>
+      <div><span class="d">DEC 11, 2026</span><br>Last day. A moment of silence for all the wet clay she leaves behind. 🪿</div>
+    </div>
+  </div>
+
+  <!-- AWARDS -->
+  <div class="box alt3" id="awards">
+    <h2>🎖 Certificates Of Excellence 🎖</h2>
+    <div class="grid">
+      <div class="cert float" style="--d:7s"><div class="ttl">Official Award</div><div class="seal">🥇</div><div class="aw">Chief Word Nerd</div><div>For services rendered to the English language, and also to Slack threads where we all needed one better word.</div></div>
+      <div class="cert float" style="--d:6s;--x:-12px"><div class="ttl">Official Award</div><div class="seal">✂️</div><div class="aw">Ruthless Simplifier</div><div>For making 12 slides into 4 and 4 into 1 sentence. Nobody has ever missed the other 11.</div></div>
+      <div class="cert float" style="--d:8s"><div class="ttl">Official Award</div><div class="seal">🌳</div><div class="aw">Grand Arborist Of The Trust Tree</div><div>"Trust coven is the new trust tree." Promoted accordingly.</div></div>
+      <div class="cert float" style="--d:5s;--x:-8px"><div class="ttl">Official Award</div><div class="seal">🐬</div><div class="aw">Dolphin Landing Page Speedrunner</div><div>Impossible things, mere minutes.</div></div>
+      <div class="cert float" style="--d:9s"><div class="ttl">Official Award</div><div class="seal">🪄</div><div class="aw">Best Beep Borp</div><div>Voted by Aaron. Strong belief, lightly held. Still true.</div></div>
+      <div class="cert float" style="--d:6s"><div class="ttl">Official Award</div><div class="seal">👯</div><div class="aw">Emma's Work Wife</div><div>Time on Slack together: 7 of every 8 hours. Lifetime achievement. No refunds.</div></div>
+    </div>
+  </div>
+
+  <!-- NEXT -->
+  <div class="box" id="next">
+    <h2>🚀 What's Next For Gabi 🚀</h2>
+    <div class="grid">
+      <div>
+        <h3>📍 Now booking: Austin, TX</h3>
+        <div class="listing float" style="--d:7s">
+          <div class="pic">🏡</div>
+          <div class="t">
+            <b>Entire brand strategy · Austin, TX</b>
+            <p>★ 5.0 · Superhost · Brand Strategy Director</p>
+            <p>1 guest · 1 (very small) guest arriving H1 2027</p>
+            <p>Amenities: wet clay, umami, no gravity, ruthless simplifying</p>
+            <p><b>Priceless</b> per night</p>
+            <p style="color:#c00;font-size:12px">Rare find: this host is usually booked.</p>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h3>👶 Loading Little Dude...</h3>
+        <div class="meter" style="height:40px"><i id="bbar" style="width:0"></i></div>
+        <div class="center" style="color:var(--yellow)" id="bpct">Loading... please do not refresh. Expected arrival: H1 2027.</div>
+        <p class="center"><button class="pink" onclick="firstWord()">Predict baby's first word</button></p>
+        <div class="readout" id="bw"></div>
+      </div>
+    </div>
+    <hr class="rb">
+    <p class="center" style="font-size:20px">Airbnb is so lucky. The little dude is luckier. And Austin, TX: you'd better be ready.</p>
+  </div>
+
+  <!-- GUESTBOOK -->
+  <div class="box alt" id="guestbook">
+    <h2>📖 Sign The Guestbook 📖</h2>
+    <p class="center" style="margin-top:0">What your colleagues said when you broke the news (from #marketing-full-team, as seen in the real world):</p>
+    <div id="gb"></div>
+    <hr class="rb">
+    <div class="center">
+      <input id="gbn" placeholder="Your name" style="width:200px"><br><br>
+      <textarea id="gbm" rows="3" style="width:90%;max-width:500px" placeholder="Leave a message for Gabi..."></textarea><br><br>
+      <button class="hot" onclick="sign()">✍️ Sign it</button>
+    </div>
+  </div>
+
+  <footer>
+    <div class="rainbow" style="font-size:26px">Don't you dare be a stranger. XO!</div>
+    <p>Always a friend in Austin, TX. 🤠</p>
+    <div>
+      <span class="badge">Best viewed in Netscape Navigator 4.0</span>
+      <span class="badge">800 x 600</span>
+      <span class="badge">Made with 100% wet clay</span>
+      <span class="badge">Powered by umami</span>
+      <span class="badge">No gravity were harmed</span>
+      <span class="badge">Function Alumni Webring ◀ ▶</span>
+    </div>
+    <p style="font-size:12px">© 2026 Emma Nemtin. All rights reserved. All lefts also reserved. This site has not been reviewed by Legal, Medical Fact-Check, or any dolphin.</p>
+    <p style="font-size:12px">psst... try the Konami code: ↑ ↑ ↓ ↓ ← → ← → B A</p>
+  </footer>
+</div>
+
+<script>
+/* ---------- helpers ---------- */
+const $ = id => document.getElementById(id);
+const rnd = a => a[Math.floor(Math.random()*a.length)];
+
+/* days at Function */
+(function(){
+  const start = new Date(2025,5,24), end = new Date(2026,11,11);
+  $('days').textContent = Math.round((end-start)/86400000);
+})();
+
+/* sound */
+let ac;
+function tone(f,d,t='square',v=.05,when=0){
+  try{
+    ac = ac || new (window.AudioContext||window.webkitAudioContext)();
+    const o=ac.createOscillator(), g=ac.createGain();
+    o.type=t;o.frequency.value=f;g.gain.value=v;
+    o.connect(g);g.connect(ac.destination);
+    const s=ac.currentTime+when;o.start(s);g.gain.exponentialRampToValueAtTime(.0001,s+d);o.stop(s+d);
+  }catch(e){}
+}
+function beepBoop(){tone(880,.12,'square',.05,0);tone(440,.18,'square',.05,.14);}
+
+/* sparkle trail */
+let last=0;
+document.addEventListener('mousemove',e=>{
+  const n=Date.now(); if(n-last<45)return; last=n;
+  const s=document.createElement('div');s.className='spark';
+  s.textContent=rnd(['✨','⭐','💫','🌟','🍅','🪿']);
+  s.style.left=e.clientX+'px';s.style.top=e.clientY+'px';
+  document.body.appendChild(s);setTimeout(()=>s.remove(),900);
+});
+
+/* geese */
+function gooseRain(){
+  for(let i=0;i<24;i++){
+    setTimeout(()=>{
+      const g=document.createElement('div');g.className='goose';g.textContent='🪿';
+      g.style.left=Math.random()*95+'vw';g.style.animationDuration=(3+Math.random()*3)+'s';
+      document.body.appendChild(g);setTimeout(()=>g.remove(),6500);
+    },i*120);
+  }
+  tone(523,.1,'triangle',.07,0);tone(659,.1,'triangle',.07,.1);tone(784,.2,'triangle',.07,.2);
+}
+
+/* modes */
+function toggleGravity(){
+  const on = document.body.classList.toggle('nogravity');
+  $('gravBtn').textContent = '🚀 NO GRAVITY MODE: ' + (on?'ON':'OFF');
+  if(on){
+    document.querySelectorAll('.box,.card,.camp,.cert,.gabi-face,.listing,.parade li,.gb-entry').forEach(el=>{
+      el.classList.add('float');
+      el.style.setProperty('--x',(Math.random()*40-20)+'px');
+      el.style.setProperty('--y',(Math.random()*-40-6)+'px');
+      el.style.setProperty('--r',(Math.random()*6-3)+'deg');
+      el.style.setProperty('--d',(4+Math.random()*6)+'s');
+      el.style.setProperty('--dl',(-Math.random()*5)+'s');
+    });
+    tone(220,.5,'sine',.08);tone(330,.5,'sine',.08,.2);tone(660,.8,'sine',.08,.4);
+  }
+}
+function toggleSauce(){
+  const on=document.body.classList.toggle('sauce');
+  if(on){tone(120,.4,'sawtooth',.06);tone(90,.5,'sawtooth',.06,.15);}
+}
+
+/* ---------- CLAY ---------- */
+const clay=$('clay'), setr=$('set');
+const radii=()=>`${40+Math.random()*30}% ${40+Math.random()*30}% ${40+Math.random()*30}% ${40+Math.random()*30}% / ${40+Math.random()*30}% ${40+Math.random()*30}% ${40+Math.random()*30}% ${40+Math.random()*30}%`;
+let squish=0;
+const stratNames=['Brand Platform v0.7','Partnership Narrative (rough)','Equinox Big Idea','Hot Sauce Emoji Strategy','Trust Tree 2.0','Dolphin Positioning','Mad Libs: The Sequel','Function Like It\'s 2027'];
+function reshape(){
+  if(+setr.value>60){ $('clayout').textContent='This is no longer wet clay. Please return to Gabi for more clay.'; return;}
+  clay.style.borderRadius=radii();
+  $('clayout').textContent='New shape: "'+rnd(stratNames)+'". Still wet. Still directional, not formal.';
+  tone(180+Math.random()*100,.15,'sine',.08);
+}
+clay.addEventListener('mousemove',e=>{
+  if(+setr.value>60)return;
+  const r=clay.getBoundingClientRect();
+  const dx=(e.clientX-r.left)/r.width-.5, dy=(e.clientY-r.top)/r.height-.5;
+  clay.style.transform=`scale(${1+Math.abs(dx)*.15},${1-Math.abs(dy)*.15}) rotate(${dx*10}deg)`;
+  if(e.buttons){clay.style.borderRadius=radii();}
+});
+clay.addEventListener('mouseleave',()=>clay.style.transform='');
+clay.addEventListener('click',()=>{
+  squish++; reshape();
+  if(squish%7===0) $('clayout').textContent='You have squished the clay '+squish+' times. This is, in fact, a "creative process."';
+});
+setr.addEventListener('input',()=>{
+  const v=+setr.value;
+  clay.classList.toggle('set',v>60);
+  if(v>60) $('clayout').textContent='⚠️ It has set. It is now a "final deck." Everyone panic.';
+  else if(v>30) $('clayout').textContent='Getting firmer... somebody put hearts, smarts, and all the things behind it.';
+  else $('clayout').textContent='Wet clay. Maximum possibility.';
+});
+function takeLeave(x){
+  $('clayout').textContent = x==='take'
+    ? '✅ Taken. Gabi is pleased but unbothered. "As always, take or leave."'
+    : '🚫 Left. No notes. No ego. This is why she is the best.';
+  beepBoop();
+}
+
+/* ---------- UMAMI ---------- */
+const ing=['Emma','Gabi','Function','Equinox','Eight Sleep','Erewhon','Sweetgreen','Airbnb','Wet clay','A silly goose','A dolphin','Hot sauce','A trust tree','The Austin sun','A baby boy','A brand brief'];
+[$('u1'),$('u2')].forEach((s,i)=>{ing.forEach((n,j)=>{const o=document.createElement('option');o.textContent=n;if(j===i)o.selected=true;s.appendChild(o);});});
+function umami(){
+  const a=$('u1').value,b=$('u2').value;
+  let score=60+Math.floor(Math.random()*40);
+  if((a==='Emma'&&b==='Gabi')||(a==='Gabi'&&b==='Emma')) score=100;
+  if(a===b) score=12;
+  $('umeter').style.width=score+'%';
+  let msg;
+  if(score===100) msg='UMAMI: 100%. Off the charts. Scientists are baffled. 7 out of every 8 hours, as predicted.';
+  else if(a===b) msg='UMAMI: '+score+'%. That is just one thing, by itself. No magic happens when you do that.';
+  else msg='UMAMI: '+score+'%. '+rnd([
+    'Unlocks an experience only possible between '+a+' and '+b+'.',
+    a+' x '+b+': this is the part where the crowd quiets and leans in.',
+    'It\'s the umami that happens when '+a+' meets '+b+'. Do not overthink it.',
+    'Gabi would say: "This is the one."'
+  ]);
+  $('uout').textContent=msg;
+  tone(392,.1,'triangle',.07);tone(523,.1,'triangle',.07,.1);tone(784,.25,'triangle',.07,.2);
+}
+
+/* ---------- MAD LIBS ---------- */
+function mad(){
+  const v=['m1','m2','m3','m4','m5','m6'].map(i=>$(i).value||'___');
+  $('mlout').innerHTML=
+   `<b>BRIEF: ${v[2].toUpperCase()} x FUNCTION</b><br><br>`+
+   `When someone asks you at a party what a <b>${v[0]}</b> is, the crowd always quiets and leans in when I say <b>${v[1]}</b>.<br>`+
+   `The one word I use to describe how ${v[2]} makes me feel is <b>${v[3]}</b>.<br><br>`+
+   `Next steps: keep <b>${v[4]}</b>, stay in no gravity mode, and get absolutely <b>${v[5]}</b>.<br><br>`+
+   `<i>As always, take or leave. XO!</i>`;
+  beepBoop();
+}
+const gTemplates=[
+ ()=>`Rock on. I'll put together some absolute wet clay on ${rnd(['the deck','the platform','the partnership strategy','the hot sauce emoji'])} today. As always, take or leave.`,
+ ()=>`We are officially ${rnd(['lost in the sauce','in no gravity mode','at peak umami','in wet clay territory'])}.`,
+ ()=>`${rnd(['Copy paste.','Ew.','Lookinngggg.','No regrets moves.'])} ${rnd(['Beep boop.','Let me know.','You just let me knowwww.'])}`,
+ ()=>`Honestly? Some of these are overwritten. What if we reversed some of them and ruthlessly simplified the rest?`,
+ ()=>`That's not a trust tree anymore. That's a trust coven. 🧙‍♀️`,
+ ()=>`If only there was a ${rnd(['hot sauce one','goose one','dolphin one'])}.`
+];
+function gabiism(){ $('mlout').innerHTML='<b>🎲 Overheard in a Gabi meeting:</b><br><br>“'+rnd(gTemplates)()+'”'; beepBoop(); }
+
+/* ---------- DOLPHIN TIMER ---------- */
+(function(){
+  let s=299;
+  setInterval(()=>{ s=s<=0?299:s-1; $('lpt').textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0'); },1000);
+})();
+
+/* ---------- BABY ---------- */
+(function(){
+  let p=0;
+  setInterval(()=>{ p=Math.min(p+Math.random()*3,88); $('bbar').style.width=p+'%'; $('bpct').textContent='Loading Little Dude... '+Math.floor(p)+'% (please do not refresh). Expected arrival: H1 2027.'; },1200);
+})();
+function firstWord(){
+  $('bw').textContent='Baby\'s first word: "'+rnd(['Wet clay.','Umami.','No gravity!','Sauce.','Beep boop.','Take or leave.','Goose.','Lookinngggg.','Dolphin landing page.'])+'"';
+  beepBoop();
+}
+
+/* ---------- GUESTBOOK ---------- */
+const entries=[
+ ['Erika','No gravity mode you\'re a real gem of a human. Truly a diamond (real, flawed, sparkly) in the rough. Thank you for your silliness, insane craft for briefs, mad libs, strategy decks, and being oh so human always. Will miss you in the Slack and crockpot worlds, silly goose. 🪿'],
+ ['Tova','You will be missed so hard. So so hard. Who will suspend gravity with us?'],
+ ['Aaron','Strong belief but lightly held: I think you\'re one of the best beep borps out there.'],
+ ['Mary','We will miss your brain and humor and face every day.'],
+ ['Julia','Whoever will be graced with your presence next is BLESSED. We will miss your ingenuity and beloved deck presentations.'],
+ ['Adden','Airbnb is so lucky, but that little boy is the true luckiest. Can\'t wait to watch you take on your best chapter yet!!!'],
+ ['Nick','Gutted to see you fly away, excited to see you soar!'],
+ ['Kieran','Best of luck, will be sure to tap you up for Austin recs.'],
+ ['Talia','You are such a force. We will miss you.']
+];
+function render(){
+  $('gb').innerHTML=entries.map(e=>`<div class="gb-entry"><small>✔ verified</small><b>${esc(e[0])}:</b> ${esc(e[1])}</div>`).join('');
+}
+function esc(s){return s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function sign(){
+  const n=$('gbn').value.trim(),m=$('gbm').value.trim();
+  if(!n||!m){alert('Please add a name and a message. Even Gabi can\'t simplify a blank page.');return;}
+  entries.push([n,m]);render();$('gbn').value='';$('gbm').value='';gooseRain();
+}
+render();
+
+/* ---------- Konami ---------- */
+const k=[38,38,40,40,37,39,37,39,66,65];let ki=0;
+document.addEventListener('keydown',e=>{
+  ki=(e.keyCode===k[ki])?ki+1:0;
+  if(ki===k.length){ki=0;gooseRain();toggleGravity();setTimeout(toggleSauce,800);alert('🪿 SECRET UNLOCKED: Gabi, you are the umami. 🪿');}
+});
+</script>
+</body>
+</html>
